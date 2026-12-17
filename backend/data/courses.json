@@ -1,0 +1,217 @@
+[
+  {
+    "course_id": "CRS-101",
+    "title": "Kaveri Digital Way & Multi-Entity Induction",
+    "provider": "Internal - People Ops",
+    "category": "Culture & Onboarding",
+    "roles": [
+      "All"
+    ],
+    "duration_hours": 2.0,
+    "mandatory": true,
+    "day_target": 7,
+    "description": "Overview of BazaarX, LogiFlow, and BrandCraft business models, CyberHub HQ norms, and Kaveri leadership principles."
+  },
+  {
+    "course_id": "CRS-102",
+    "title": "POSH Awareness & Inclusive Workplace Certification",
+    "provider": "Internal - Ethics & IC",
+    "category": "Compliance",
+    "roles": [
+      "All"
+    ],
+    "duration_hours": 1.5,
+    "mandatory": true,
+    "day_target": 14,
+    "description": "Mandatory statutory POSH Act 2013 training, bystander intervention, and IC reporting workflows."
+  },
+  {
+    "course_id": "CRS-103",
+    "title": "DPDP Act 2023, InfoSec & GenAI Acceptable Use",
+    "provider": "Internal - InfoSec",
+    "category": "Security & Privacy",
+    "roles": [
+      "All"
+    ],
+    "duration_hours": 1.5,
+    "mandatory": true,
+    "day_target": 10,
+    "description": "Data classification, phishing defense, Zero Trust VPN setup, and strict PII redaction rules for LLM tools."
+  },
+  {
+    "course_id": "CRS-104",
+    "title": "Production LangGraph & Agentic Workflows",
+    "provider": "Internal - AI Platform Guild",
+    "category": "AI Engineering",
+    "roles": [
+      "AI Engineer",
+      "Software Engineer",
+      "ML Engineer"
+    ],
+    "duration_hours": 6.0,
+    "mandatory": false,
+    "day_target": 30,
+    "description": "Building stateful agent graphs, tool calling, human-in-the-loop interrupts, and deterministic fallback patterns."
+  },
+  {
+    "course_id": "CRS-105",
+    "title": "Hybrid RAG, Evaluation Harnesses & LLM Safety",
+    "provider": "DeepLearning.AI / Internal",
+    "category": "AI Engineering",
+    "roles": [
+      "AI Engineer",
+      "Data Analyst",
+      "Software Engineer"
+    ],
+    "duration_hours": 5.0,
+    "mandatory": false,
+    "day_target": 45,
+    "description": "BM25 + dense vector fusion, citation grounding, Presidio PII scrubbing, and golden-set regression evals."
+  },
+  {
+    "course_id": "CRS-106",
+    "title": "BazaarX & LogiFlow Data Warehouse Architecture (DuckDB & dbt)",
+    "provider": "Internal - Data Platform",
+    "category": "Data & Analytics",
+    "roles": [
+      "AI Engineer",
+      "Growth Analyst",
+      "Data Analyst",
+      "Product Manager"
+    ],
+    "duration_hours": 4.0,
+    "mandatory": false,
+    "day_target": 30,
+    "description": "Schema walkthrough across order, fulfillment, merchant, and people tables plus sqlglot query safety standards."
+  },
+  {
+    "course_id": "CRS-107",
+    "title": "Growth Experimentation & Causal A/B Testing at Scale",
+    "provider": "Reforge / Internal",
+    "category": "Growth & Analytics",
+    "roles": [
+      "Growth Analyst",
+      "Product Manager"
+    ],
+    "duration_hours": 6.0,
+    "mandatory": false,
+    "day_target": 45,
+    "description": "Designing statistically powered marketplace experiments, guardrail metrics, and retention cohorts for BrandCraft."
+  },
+  {
+    "course_id": "CRS-108",
+    "title": "SQL Funnel Diagnostics & Mixpanel Mastery",
+    "provider": "Internal - Growth Guild",
+    "category": "Growth & Analytics",
+    "roles": [
+      "Growth Analyst",
+      "Product Manager",
+      "Data Analyst"
+    ],
+    "duration_hours": 3.5,
+    "mandatory": false,
+    "day_target": 25,
+    "description": "Hands-on cohort retention, CAC/LTV payback modeling, and self-serve funnel dashboards."
+  },
+  {
+    "course_id": "CRS-109",
+    "title": "D2C Marketplace & SaaS Pricing Strategy",
+    "provider": "Reforge",
+    "category": "Product Management",
+    "roles": [
+      "Product Manager",
+      "Growth Analyst"
+    ],
+    "duration_hours": 4.5,
+    "mandatory": false,
+    "day_target": 60,
+    "description": "Packaging SaaS tiers, merchant take-rates, and monetization levers across BrandCraft and BazaarX."
+  },
+  {
+    "course_id": "CRS-110",
+    "title": "Writing Crisp PRDs & Executive Decision Memos",
+    "provider": "Internal - Product Leadership",
+    "category": "Product Management",
+    "roles": [
+      "Product Manager",
+      "AI Engineer"
+    ],
+    "duration_hours": 2.5,
+    "mandatory": false,
+    "day_target": 30,
+    "description": "Kaveri Digital Group 6-pager narrative format, KPI trees, and cross-entity stakeholder alignment."
+  },
+  {
+    "course_id": "CRS-111",
+    "title": "Microservices Reliability, FastAPI & Observability",
+    "provider": "Internal - Core Infra",
+    "category": "Software Engineering",
+    "roles": [
+      "Software Engineer",
+      "AI Engineer"
+    ],
+    "duration_hours": 4.0,
+    "mandatory": false,
+    "day_target": 35,
+    "description": "Structured logging, OpenTelemetry tracing, circuit breakers, and zero-downtime Kubernetes/Render rollouts."
+  },
+  {
+    "course_id": "CRS-112",
+    "title": "LogiFlow Hyperlocal Supply Chain & SLA Operations",
+    "provider": "Internal - LogiFlow Academy",
+    "category": "Operations",
+    "roles": [
+      "Logistics Manager",
+      "Operations",
+      "Product Manager"
+    ],
+    "duration_hours": 3.0,
+    "mandatory": false,
+    "day_target": 30,
+    "description": "Dark-store dispatch routing, carrier SLA scoring, and reverse-logistics optimization."
+  },
+  {
+    "course_id": "CRS-113",
+    "title": "People Analytics & Ethical AI in HR",
+    "provider": "Internal - People Innovation",
+    "category": "HR & Leadership",
+    "roles": [
+      "HRBP",
+      "AI Engineer",
+      "Manager"
+    ],
+    "duration_hours": 3.0,
+    "mandatory": false,
+    "day_target": 50,
+    "description": "Fairness auditing in resume screening, blind evaluation rubrics, and DPDP-compliant workforce analytics."
+  },
+  {
+    "course_id": "CRS-114",
+    "title": "First-90-Day Coaching & Structured 1:1 Frameworks",
+    "provider": "Internal - Talent Management",
+    "category": "HR & Leadership",
+    "roles": [
+      "Manager",
+      "HRBP",
+      "Product Manager"
+    ],
+    "duration_hours": 2.5,
+    "mandatory": false,
+    "day_target": 40,
+    "description": "Running effective bi-weekly 1:1s, OKR calibration, and constructive appraisal feedback."
+  },
+  {
+    "course_id": "CRS-115",
+    "title": "Next.js App Router & Accessible Executive UI Design",
+    "provider": "Frontend Masters / Internal",
+    "category": "Software Engineering",
+    "roles": [
+      "Software Engineer",
+      "AI Engineer"
+    ],
+    "duration_hours": 4.5,
+    "mandatory": false,
+    "day_target": 60,
+    "description": "Building responsive TypeScript + Tailwind interfaces with real-time streaming states and data visualizations."
+  }
+]

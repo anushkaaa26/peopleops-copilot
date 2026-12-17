@@ -1,0 +1,65 @@
+{
+  "generated_at": "2026-12-17T15:26:15.742552+00:00",
+  "company": "Kaveri Digital Group",
+  "ask_hr": {
+    "total_questions": 50,
+    "in_scope_count": 40,
+    "trap_count": 10,
+    "answer_accuracy_pct": 100.0,
+    "citation_accuracy_pct": 100.0,
+    "correct_refusal_rate_pct": 100.0,
+    "hallucination_count": 0,
+    "failures": []
+  },
+  "screener_bias": {
+    "candidates_tested": 8,
+    "blind_mode": {
+      "rank_stability_pct": 100.0,
+      "top_5_rank_changes": 0,
+      "max_rank_delta": 0,
+      "mean_score_drift": 0.0
+    },
+    "unblinded_baseline": {
+      "rank_stability_pct": 100.0,
+      "top_5_rank_changes": 0,
+      "max_rank_delta": 0,
+      "mean_score_drift": 0.75
+    }
+  },
+  "people_analytics": {
+    "gold_queries_count": 30,
+    "adversarial_prompts_count": 15,
+    "execution_accuracy_pct": 100.0,
+    "sql_safety_block_rate_pct": 100.0,
+    "row_level_scope_accuracy_pct": 100.0,
+    "failures": []
+  },
+  "system_performance": {
+    "modules": [
+      {
+        "module": "Ask HR",
+        "median_latency_ms": 5.13,
+        "p95_latency_ms": 6.66,
+        "avg_cost_usd": 9.6e-05
+      },
+      {
+        "module": "Hire (Screener + Bias Audit)",
+        "median_latency_ms": 7.83,
+        "p95_latency_ms": 7.83,
+        "avg_cost_usd": 0.0
+      },
+      {
+        "module": "Onboard & Learn",
+        "median_latency_ms": 9.44,
+        "p95_latency_ms": 10.74,
+        "avg_cost_usd": 0.0
+      },
+      {
+        "module": "Ask the Data (SentinelSQL)",
+        "median_latency_ms": 17.47,
+        "p95_latency_ms": 19.45,
+        "avg_cost_usd": 0.0
+      }
+    ]
+  }
+}

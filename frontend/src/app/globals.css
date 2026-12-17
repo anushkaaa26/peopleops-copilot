@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-inter: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-inter);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-[#FAF8F5] text-[#1F1D1A] dark:bg-[#141413] dark:text-[#F3F1EC] transition-colors duration-200;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.paper-card {
+  @apply rounded-2xl border border-[#E6E0D8] dark:border-[#2A2926] bg-white dark:bg-[#1C1B19] shadow-[0_1px_2px_rgba(31,29,26,0.04)];
+}
+
+.pastel-card-hover {
+  @apply transition-colors duration-150;
+}

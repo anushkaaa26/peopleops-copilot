@@ -1,0 +1,10 @@
+[project]
+name = "peopleops-copilot-backend"
+version = "1.0.0"
+description = "PeopleOps Copilot - AI HR & Employee Lifecycle Workbench for Kaveri Digital Group"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v"
