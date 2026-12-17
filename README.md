@@ -5,6 +5,7 @@
 **An evaluation-backed, privacy-first AI HR & Employee Lifecycle Workbench for Kaveri Digital Group (`BazaarX`, `LogiFlow`, `BrandCraft` — 800 active employees, Gurugram HQ).**
 
 [![Python 3.12+](https://img.shields.io/badge/Python-3.12+-1F6E58?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel%20App-0E7490?style=for-the-badge&logo=vercel&logoColor=white)](https://peopleops-copilot.vercel.app/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.168-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![LangGraph](https://img.shields.io/badge/LangGraph-HITL%20Agents-5B45A8?style=for-the-badge)](https://langchain-ai.github.io/langgraph/)
 [![Next.js 14](https://img.shields.io/badge/Next.js-14%20App%20Router-1F1D1A?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
@@ -12,6 +13,7 @@
 [![Pytest](https://img.shields.io/badge/Tests-18%2F18%20Passing-1F6E58?style=for-the-badge&logo=pytest&logoColor=white)](#tests--evaluation-benchmarks)
 [![SQL Safety](https://img.shields.io/badge/SentinelSQL-100%25%20Block%20Rate-9A4D12?style=for-the-badge)](#3-team-insights--sentinelsql-safety-gate-duckdb--sqlglot)
 
+[Try Live App](https://peopleops-copilot.vercel.app/) &bull;
 [Live Walkthrough Demo](#walkthrough-video--demo) &bull;
 [Visual Tour](#visual-product-tour) &bull;
 [Architecture](#architecture) &bull;
@@ -25,6 +27,8 @@
 
 ## Walkthrough Video & Demo
 
+> **Live App (Zero-Login Demo):** **[https://peopleops-copilot.vercel.app/](https://peopleops-copilot.vercel.app/)**
+>
 > **Zero-Friction Recruiter Demo Mode:** No login wall. Switch between `Employee`, `Eng Manager`, and `HR Admin` from the top bar to test live RBAC, PII redaction, LangGraph approvals, and `sqlglot` safety guardrails out-of-the-box — even without an external LLM API key.
 
 ![PeopleOps Copilot Interactive Walkthrough](docs/media/peopleops-demo.gif)
